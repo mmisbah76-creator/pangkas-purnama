@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PANGKAS RAMBUT PURNAMA - EMOSI GUARANTEED</title>
+    <style>
+        /* Gaya Visual yang Menyakitkan Mata */
+        body {
+            background-color: #ccff00; /* Kuning Stabilo */
+            color: #ff0000; /* Merah Menyala */
+            font-family: "Comic Sans MS", "Comic Sans", cursive;
+            cursor: url('https://cur.cursors-4u.net/others/oth-9/oth812.cur'), auto;
+            overflow-x: hidden;
+            text-align: center;
+        }
+
+        /* Animasi Pusing */
+        @keyframes getar {
+            0% { transform: translate(1px, 1px) rotate(0deg); }
+            10% { transform: translate(-1px, -2px) rotate(-1deg); }
+            20% { transform: translate(-3px, 0px) rotate(1deg); }
+            30% { transform: translate(3px, 2px) rotate(0deg); }
+            40% { transform: translate(1px, -1px) rotate(1deg); }
+            50% { transform: translate(-1px, 2px) rotate(-1deg); }
+            60% { transform: translate(-3px, 1px) rotate(0deg); }
+            70% { transform: translate(3px, 1px) rotate(-1deg); }
+            80% { transform: translate(-1px, -1px) rotate(1deg); }
+            90% { transform: translate(1px, 2px) rotate(0deg); }
+            100% { transform: translate(1px, -2px) rotate(-1deg); }
+        }
+
+        @keyframes muter {
+            0% { transform: rotate(5deg); color: blue; }
+            50% { transform: rotate(-5deg); color: lime; }
+            100% { transform: rotate(5deg); color: magenta; }
+        }
+
+        h1 {
+            background: black;
+            color: white;
+            padding: 10px;
+            font-size: 50px;
+        }
+
+        .harga-utama {
+            font-size: 80px;
+            font-weight: bold;
+            animation: getar 0.2s infinite;
+            display: inline-block;
+            margin: 20px;
+        }
+
+        /* Container WhatsApp yang Bikin Juring */
+        .wa-container {
+            background: white;
+            border: 10px dashed red;
+            padding: 20px;
+            display: inline-block;
+            margin-top: 50px;
+        }
+
+        .wa-angka span {
+            display: inline-block;
+            font-size: 45px;
+            font-weight: 900;
+            margin: 0 2px;
+            animation: muter 0.3s infinite;
+        }
+
+        /* Tombol yang Lari-lari */
+        #tombolLari {
+            position: absolute;
+            top: 60%;
+            left: 45%;
+            padding: 20px 40px;
+            background: #00ff00;
+            color: black;
+            font-weight: bold;
+            border: 5px double black;
+            cursor: pointer;
+            z-index: 999;
+        }
+
+        .snk {
+            font-size: 7px;
+            color: #333;
+            margin-top: 100px;
+        }
+
+        /* Iklan Melayang Ga Jelas */
+        .iklan {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            background: blue;
+            color: yellow;
+            padding: 5px;
+            font-size: 12px;
+            transform: rotate(-20deg);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="iklan">IKLAN: OBAT ANTI BOTAK TERPERCAYA!!!</div>
+
+    <marquee scrollamount="25"><h1>PANGKAS RAMBUT PURNAMA - POTONG DULU, NYESEL KEMUDIAN - PANGKAS RAMBUT PURNAMA</h1></marquee>
+
+    <div class="harga-utama">CUMA 45K!!</div>
+    <br>
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJmZzRyeXF6Znd4ZzRyeXF6Znd4ZzRyeXF6Znd4ZzRyeXF6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKMGpxxca2lIez6/giphy.gif" width="250">
+
+    <div class="wa-container">
+        <p style="color: black; margin: 0;">CATAT NOMORNYA SEBELUM HILANG:</p>
+        <div class="wa-angka">
+            <span>0</span><span style="animation-delay: 0.1s">8</span><span style="animation-delay: 0.2s">5</span><span style="animation-delay: 0.3s">8</span>
+            <span>2</span><span style="animation-delay: 0.1s">4</span><span style="animation-delay: 0.4s">5</span><span style="animation-delay: 0.2s">9</span>
+            <span>9</span><span style="animation-delay: 0.5s">3</span><span style="animation-delay: 0.3s">5</span><span style="animation-delay: 0.1s">6</span>
+        </div>
+    </div>
+
+    <button id="tombolLari" onmouseover="lariDong(this)">KLIK UNTUK DISKON 99%</button>
+
+    <p class="snk">
+        *Syarat dan Ketentuan: Harga 45rb hanya berlaku jika tukang cukurnya lagi senang. <br>
+        Jika tukang cukur sedang galau, harga naik jadi 450rb. <br>
+        Biaya tambahan: Sewa kaca (5k), Biaya sisir (2k/sisiran), Biaya dengerin curhat (50k/jam).
+    </p>
+
+    <iframe src="https://www.youtube.com/embed/cy9v2Lp98L8?autoplay=1&mute=0" style="display:none"></iframe>
+
+    <script>
+        // Fungsi buat bikin tombol lari dari kenyataan
+        function lariDong(tombol) {
+            var x = Math.random() * (window.innerWidth - tombol.clientWidth);
+            var y = Math.random() * (window.innerHeight - tombol.clientHeight);
+            tombol.style.left = x + 'px';
+            tombol.style.top = y + 'px';
+        }
+
+        // Bikin alert yang muncul terus menerus buat ganggu
+        setTimeout(function() {
+            alert("YAKIN MAU POTONG DI PURNAMA? RAMBUT GAK BISA TUMBUH LAGI LHO!");
+        }, 5000);
+    </script>
+
+    <a href="https://wa.me/6285824599356?text=Halo%20Purnama,%20saya%20siap%20emosi%20demi%20potong%20rambut%2045k" 
+       style="position: fixed; bottom: 5px; right: 5px; background: green; color: white; text-decoration: none; font-size: 5px; padding: 2px;">
+       wa
+    </a>
+
+</body>
+</html>
